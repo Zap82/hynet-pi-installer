@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/bash2
 set -euo pipefail
 
 SUB_URL="${1:-}"
